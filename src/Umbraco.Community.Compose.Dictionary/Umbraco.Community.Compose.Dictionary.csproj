@@ -39,7 +39,7 @@
     <!-- Used by ComposeAuthenticationMessageHandler to request a client-credentials token with an
          explicit issuer. Floor matches Compose Core 18's OpenIddict dependency (7.6.0), avoiding a
          NU1605 downgrade on an Umbraco 18 host; unifies with the host's version. -->
-    <PackageReference Include="OpenIddict.Client" Version="[7.6.0, 8.0.0)" />
+    <PackageReference Include="OpenIddict.Client" Version="[7.10.1, 8.0.0)" />
   </ItemGroup>
 
   <ItemGroup>
